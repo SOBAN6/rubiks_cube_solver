@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .cube-face-white { background-color: #FFFFFF; border-color: #CCCCCC; }
+  .cube-face-yellow { background-color: #FFD500; border-color: #CCAA00; }
+  .cube-face-red { background-color: #FF0000; border-color: #CC0000; }
+  .cube-face-orange { background-color: #FF8C00; border-color: #CC7000; }
+  .cube-face-blue { background-color: #0000FF; border-color: #0000CC; }
+  .cube-face-green { background-color: #00FF00; border-color: #00CC00; }
+}
